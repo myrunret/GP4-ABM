@@ -14,3 +14,4 @@ Potential Data Sources
 (Note: In municipal boundaries updated since March 2022, the 15 wijken above use codes NA through NQ—note that NI and NO are skipped in the municipal alphabetization to avoid confusion with numbers 1 and 0. If you are looking at pre-2022 historical CBS tables, Noord was divided into 14 wijken numbered Wijk 60 through Wijk 73.)
 12.	Multiple maps/datasets on traffic https://maps-vervoerregio.nl/ 
 13.	This map allows separating municipality of Amsterdam Noord and showcases traffic disruptions, which will help to manage routing of the fleet https://melvin.ndw.nu/public?areas=1136&areaBuffer=TRUE&predefinedPeriod=FROM_TODAY 
+14. CBS Dataset that contains the amount of people with a drivers license, categorised by age and region: https://www.cbs.nl/nl-nl/cijfers/detail/83488NED
