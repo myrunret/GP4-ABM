@@ -15,3 +15,5 @@ Potential Data Sources
 12.	Multiple maps/datasets on traffic https://maps-vervoerregio.nl/ 
 13.	This map allows separating municipality of Amsterdam Noord and showcases traffic disruptions, which will help to manage routing of the fleet https://melvin.ndw.nu/public?areas=1136&areaBuffer=TRUE&predefinedPeriod=FROM_TODAY 
 14. CBS Dataset that contains the amount of people with a drivers license, categorised by age and region: https://www.cbs.nl/nl-nl/cijfers/detail/83488NED
+15. Mobility per person: https://www.cbs.nl/nl-nl/cijfers/detail/84713NED
+16. Active vehicles in The Netherlands: https://opendata.cbs.nl/#/CBS/nl/dataset/85237NED/table?ts=1793364122468
